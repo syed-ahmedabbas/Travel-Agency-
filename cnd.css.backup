@@ -1,0 +1,362 @@
+/* ==========================
+   RESET
+========================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ==========================
+   TOP MENU / HEADER
+========================== */
+#top_menu {
+  padding: 10px 0;
+  width: 100%;
+  background-color: #194553;
+  position: fixed;
+  top: 0;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  z-index: 100000;
+}
+
+#hp_link {
+  border: 2px solid transparent;
+  text-decoration: none;
+  font-size: 20px;
+  background-color: #276b80;
+  padding: 10px 25px;
+  color: white;
+  border-radius: 4px;
+}
+
+#hp_link:hover {
+  transform: scale(1.05);
+  transition: 0.25s ease-in-out;
+  border: 2px solid #d4ebf2;
+}
+
+#faq_link,
+#au_link {
+  background-color: #276b80;
+  color: white;
+  text-decoration: none;
+  padding: 10px 25px;
+  border-radius: 4px;
+  font-size: 20px;
+}
+
+#faq_link:hover,
+#au_link:hover {
+  transform: scale(1.05);
+  transition: 0.25s ease-in-out;
+  border: 2px solid #d4ebf2;
+}
+
+#searchbar {
+  font-size: 20px;
+  background: #276b80;
+  margin-left: 25px;
+  margin-right: 345px;
+  padding: 10px 15px;
+  border-radius: 4px;
+  color: white;
+  border: none;
+}
+
+#searchbar::placeholder {
+  color: #ffffff;
+}
+
+/* ==========================
+   SECOND NAVBAR
+========================== */
+.second-nav {
+  margin-top: 84px;
+  /* pushes it below fixed top menu */
+  background-color: #004466;
+  display: flex;
+  justify-content: space-around;
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 9999;
+}
+
+.nav-item {
+  display: inline-block;
+}
+
+.nav-link-wrapper {
+  display: inline-block;
+  position: relative;
+  text-align: center;
+}
+
+.nav-link {
+  color: white;
+  text-decoration: none;
+  padding: 12px 20px;
+  font-size: 18px;
+  display: block;
+  white-space: nowrap;
+  transition: background 0.3s;
+}
+
+.nav-link:hover {
+  background-color: #04384a;
+  border-radius: 5px;
+}
+
+/* DROPDOWN */
+.dropdown {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: max-content;
+  background-color: #0b4f6c;
+  border-radius: 4px;
+  overflow: hidden;
+  z-index: 100;
+}
+
+.drop-link {
+  display: block;
+  padding: 10px 15px;
+  color: white;
+  text-decoration: none;
+  border-bottom: 1px solid #093c4e;
+  white-space: nowrap;
+  transition: background 0.3s;
+}
+
+.drop-link:hover {
+  background-color: #0f6c8d;
+}
+
+/* SHOW DROPDOWN ON HOVER */
+.nav-link-wrapper:hover .dropdown {
+  display: block;
+}
+
+/* ==========================
+   PLAN / CONTENT
+========================== */
+.plan {
+  margin: 0;
+  background-color: #192e53;
+}
+
+.plan_hero {
+  background: url('./img1.jpg') center/cover no-repeat;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.plan_hero::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.45);
+}
+
+.plan_hero h1 {
+  color: white;
+  font-size: 50px;
+  font-weight: bold;
+  text-align: center;
+  position: relative;
+}
+
+.plan_container {
+  max-width: 850px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+.plan_container_card {
+  color: white;
+  padding: 20px 22px;
+  line-height: 2;
+  border-radius: 12px;
+  margin-bottom: 30px;
+}
+
+.plan_p {
+  color: white;
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  padding: 20px 22px;
+  text-align: justify;
+}
+
+h2 {
+  color: white;
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+h3 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+}
+
+p {
+  margin-bottom: 20px;
+}
+
+/* TABLE */
+.info-table {
+  width: 80%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.info-table th,
+.info-table td {
+  border: 1px solid white;
+  padding: 12px 15px;
+  text-align: center;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+#Contact_us {
+  background-color: #194553;
+  color: white;
+  width: 100%;
+  padding: 60px 40px;
+  font-family: 'Lato', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#h2 {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.contact-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+}
+
+.contact-row.header {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.contact-row p {
+  flex: 1;
+  margin: 0;
+  font-size: 16px;
+}
+
+.left {
+  text-align: left;
+  padding-left: 40px;
+}
+
+.center {
+  text-align: center;
+}
+
+.right {
+  text-align: right;
+  padding-right: 40px;
+}
+
+#lastline {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 14px;
+  opacity: 0.85;
+}
+
+/* ==========================
+   TOGGLE BUTTON
+========================== */
+#toggle,
+#theme-checkbox {
+  display: none;
+}
+
+.display {
+  display: inline-block;
+  position: relative;
+}
+
+.display label {
+  width: 80px;
+  height: 40px;
+  border-radius: 50px;
+  background: linear-gradient(135deg, #5ce1e6 0%, #5271ff 100%);
+  display: block;
+  position: relative;
+  cursor: pointer;
+  transition: background 0.4s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.circle {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: white;
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  transition: transform 0.4s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+#toggle:checked~.display label {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+#toggle:checked~.display .circle {
+  transform: translateX(40px);
+}
+
+/* ==========================
+   DARK MODE STYLES
+========================== */
+#toggle:checked~#page-wrap {
+  background-color: #0e1a2b;
+  color: white;
+}
+
+#toggle:checked~#page-wrap header #top_menu {
+  background-color: #0d2a35;
+}
+
+#toggle:checked~#page-wrap .second-nav {
+  background-color: #002f44;
+}
+
+#toggle:checked~#page-wrap .plan {
+  background-color: #0e1a2b;
+}
+
+#toggle:checked~#page-wrap .info-table th,
+#toggle:checked~#page-wrap .info-table td {
+  border-color: #fff;
+  color: white;
+}
+
+#toggle:checked~#page-wrap #Contact_us {
+  background-color: #0d2a35;
+  color: white;
+}

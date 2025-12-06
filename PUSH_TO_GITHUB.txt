@@ -1,0 +1,37 @@
+✅ Git repository initialized and committed successfully!
+
+📋 FINAL STEPS TO UPLOAD TO GITHUB:
+
+1. Go to https://github.com and sign in (or create account)
+
+2. Click the "+" icon → "New repository"
+
+3. Repository settings:
+   - Name: ICT-Travel-Guide (or your preferred name)
+   - Description: Travel guide website for multiple destinations
+   - Choose Public or Private
+   - DO NOT check "Initialize with README" (you already have one)
+   - Click "Create repository"
+
+4. After creating, GitHub will show you commands. Run these in PowerShell:
+
+   git remote add origin https://github.com/syed-ahmedabbas/ICT-Travel-Guide.git
+   git push -u origin main
+
+   (Replace YOUR_USERNAME with your actual GitHub username)
+
+5. If asked for credentials:
+   - Username: Your GitHub username
+   - Password: Use a Personal Access Token (not your GitHub password)
+     → Get token: GitHub → Settings → Developer settings → Personal access tokens → Generate new token
+
+6. Done! Your code is now on GitHub! 🎉
+
+═══════════════════════════════════════════════════════════════
+
+📝 NOTE: Update your Git identity (optional):
+   git config --global user.name "Your Name"
+   git config --global user.email "your.email@example.com"
+
+═══════════════════════════════════════════════════════════════
+

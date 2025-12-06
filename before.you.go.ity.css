@@ -1,0 +1,425 @@
+*{
+    padding:0;
+    margin:0;
+    font-family: 'Poppins', sans-serif;
+}
+#Contact_us {
+  background-color: #194553;
+  color: white;
+  width: 100%;
+  padding-top: 10px;
+  padding-bottom: 5px;
+  font-family: 'Lato', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+#cu{
+  padding-left: 10px;
+}
+#h2 {
+  text-align: left;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.contact-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+}
+
+.contact-row.header {
+  font-weight: bold;
+  margin-bottom: 10px;
+  margin-top:10px;
+}
+
+.contact-row p {
+  flex: 1;
+  margin: 0;
+  font-size: 16px;
+}
+
+.left {
+  text-align: left;
+  padding-left: 40px;
+}
+
+.center {
+  text-align: center;
+}
+
+.right {
+  text-align: right;
+  padding-right: 40px;
+}
+
+#lastline {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 14px;
+  opacity: 0.85;
+}
+
+#top_menu{
+    font-family: 'Poppins' , 'serif';
+    z-index: 99;
+    padding:10px 0;
+    width: 100%;
+    background-color: #194553;
+    position:fixed;
+    top: 0;
+    align-items: center; 
+    gap: 20px;    
+    display: flex;
+}
+
+
+/* ======================== */
+/* SECOND NAVBAR */
+.second-nav {
+  margin-top: 90px;
+    background-color: #064663;
+    display: flex;
+    justify-content: space-between; /* evenly space items */
+    align-items: center;
+    padding: 10px 20px;
+}
+
+/* NAV ITEM */
+.nav-item {
+    display: inline-block; /* keeps item separate */
+}
+
+/* NAV LINK WRAPPER */
+.nav-link-wrapper {
+    display: inline-block;
+    position: relative; /* dropdown positioned relative to this */
+    text-align: center;
+}
+
+/* NAV LINK */
+.nav-link {
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    font-size: 18px;
+    display: block;
+    white-space: nowrap;
+    transition: background 0.3s;
+}
+
+.nav-link:hover {
+    background-color: #04384a;
+    border-radius: 5px;
+}
+
+/* DROPDOWN */
+.dropdown {
+    display: none;
+    position: absolute;
+    top: 100%; /* directly below link */
+    left: 0;
+    width: 100%; /* same width as link wrapper */
+    background-color: #0b4f6c;
+    border-radius: 4px;
+    overflow: hidden;
+    z-index: 100;
+}
+
+/* DROPDOWN LINKS */
+.drop-link {
+    display: block;
+    padding: 10px 15px;
+    color: white;
+    text-decoration: none;
+    border-bottom: 1px solid #093c4e;
+    white-space: nowrap;
+    transition: background 0.3s;
+}
+
+.drop-link:hover {
+    background-color: #0f6c8d;
+}
+html{
+      scroll-behavior:smooth;
+
+}
+/* SHOW DROPDOWN ON HOVER */
+.nav-link-wrapper:hover .dropdown {
+    display: block;
+}
+
+/* ======================== */
+/* PAGE SECTIONS */
+section {
+    padding: 20px;
+    border-bottom: 2px solid transparent;
+    font-size: 22px;
+    height: auto; /* allow section to expand */
+}
+
+
+
+#hp_link, #au_link, #faq_link {
+    border-radius: 15px;
+
+    border: 2px solid transparent;
+    font-size: 20px;
+    padding: 10px 25px;
+    color: white;
+    text-decoration: none;
+    text-align: center;  
+    transition: transform 0.25s ease-in, border 0.25s ease-in-out;
+}
+#au_link{
+  margin-left:25px;
+}
+#faq_link{
+  margin-left:15px;
+}
+#hp_link:hover, #au_link:hover, #faq_link:hover{
+      border-radius: 4px;
+  transition-delay:50ms ;
+    transition-duration: 250ms;
+      background-color: #276b80;
+    transform: scale(1.05);
+    border: 2px solid #d4ebf2;
+    color: whitesmoke;
+}
+
+#searchbar{
+    font-size: 20px;
+    font-family: 'Poppins', sans-serif;
+    background-color: #276b80;
+    border: 2px solid transparent;
+    border-radius: 15px;
+    margin-left: 25px;
+    margin-right: 315px;
+    padding: 10px 15px;
+    text-align: left;  
+}
+
+#searchbar::placeholder{
+    color: #ffffff;  
+}
+
+#searchbar:focus{
+    transition-delay:50ms ;
+    transition-duration: 250ms;
+        transition-timing-function: ease;
+
+      border-radius: 4px;
+    outline: none;
+    transform: scale(1.02);
+    border: 2px solid #d4ebf2;
+    color:white;
+}
+
+#searchbar:focus::placeholder{
+    color:#d4ebf2;
+    font-size: 21px;
+}
+
+#bg{
+    background-color: #192e53;
+    padding-bottom: 20px;
+}
+
+/* ====== CARDS FIXED ====== */
+.card {
+    color:#ffffff;
+    font-family: 'Poppins', sans-serif;
+    background-color: #284b886c; /* card background */
+    border: 2px solid black;
+    margin: 30px auto;           /* centered */
+    padding: 30px;               /* inner spacing */
+    max-width: 900px;            /* keep content inside */
+    box-shadow: 0 4px 15px rgba(87, 85, 85, 0.486);
+    border-radius: 20px;         /* rounded corners */
+    gap:40px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover{
+    transform: scale(1.03);
+}
+
+.card h2 {
+    background-color: transparent; /* fix bg spilling */
+    padding-top: 5px ;
+    padding-left: 0;
+    margin: 0 0 15px 0;
+}
+
+.card p {
+    background-color: transparent; /* fix bg spilling */
+    margin: 0 0 15px 0;
+    padding: 0;
+}
+
+#main_heading{
+    background-image: url("img1.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    color:rgb(255, 255, 255);
+    border: 0px transparent solid;
+    border-radius: 20px;
+    align-items: center;   
+    text-align: center;
+    font-size: 40px;
+    padding-top: 300px;
+    padding-bottom: 350px;
+}
+
+#mh2{
+    padding-top: 50px;
+    padding-bottom: 10px;
+    padding-left: 230px ;
+    color:rgb(255, 255, 255);
+    font-size: 30px;
+}
+
+#descmh2{
+  line-height: 1.5;
+    padding-top: 20px;
+    padding-bottom: 10px;
+    padding-left: 230px ;
+    padding-right: 200px;
+    text-align: justify;
+    font-size: 18px;
+    color: #ffffff;
+}
+h2{
+
+    font-size: 25px;
+    color:white;
+    padding: 10px 20px;
+}
+#logo{
+  height:70px;
+  padding-left: 20px;
+}
+#desc{
+
+    color:white;
+    font-size: 18px;
+    line-height: 1.5;
+    text-align: left;
+    padding: 0;          /* remove extra padding */
+    margin: 0;           /* remove extra margin */
+}
+
+table{
+
+    border: 1px white solid;
+    width: 100%;         /* fill card width */
+    margin: 10px 0;      /* spacing inside card */
+    border-collapse: collapse;
+}
+
+th{
+
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 600;
+    text-align: left;
+    padding: 5px 10px;
+}
+
+td{
+    color: #ffffff;
+
+    font-size: 18px;
+    line-height: 1.5;
+    padding: 5px 10px;
+    text-align: left;
+}
+
+/* ==========================
+   DARK MODE TOGGLE BUTTON
+========================== */
+#toggle,
+#theme-checkbox {
+  display: none;
+}
+
+.display {
+  display: inline-block;
+  position: relative;
+  vertical-align: middle;
+  margin-left: 15px;
+}
+
+.display label {
+  width: 80px;
+  height: 40px;
+  border-radius: 50px;
+  background: linear-gradient(135deg, #5ce1e6 0%, #5271ff 100%);
+  display: block;
+  position: relative;
+  cursor: pointer;
+  transition: background 0.4s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.circle {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: white;
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  transition: transform 0.4s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+#toggle:checked ~ #page-wrap .display label {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+#toggle:checked ~ #page-wrap .display .circle {
+  transform: translateX(40px);
+}
+
+/* ==========================
+   DARK MODE STYLES
+========================== */
+#toggle:checked ~ #page-wrap {
+  background-color: #0e1a2b;
+  color: white;
+}
+
+#toggle:checked ~ #page-wrap .navbar #top_menu {
+  background-color: #0d2a35;
+}
+
+#toggle:checked ~ #page-wrap .second-nav {
+  background-color: #002f44;
+}
+
+#toggle:checked ~ #page-wrap .card {
+  background-color: #1c3a5e;
+  border-color: #4a6fa5;
+}
+
+#toggle:checked ~ #page-wrap .info-table th,
+#toggle:checked ~ #page-wrap .info-table td {
+  border-color: #fff;
+  color: white;
+}
+
+#toggle:checked ~ #page-wrap #Contact_us {
+  background-color: #0d2a35;
+  color: white;
+}
+
+#toggle:checked ~ #page-wrap #searchbar {
+    background-color: #1c3a5e;
+    color: white;
+    border-color: #4a6fa5;
+}
+
+#toggle:checked ~ #page-wrap #searchbar::placeholder {
+    color: #a0c4ff;
+}
